@@ -12,6 +12,8 @@ export default {
   title: 'Form/FieldDate',
 };
 
+const today = new Date();
+
 const zFormSchema = () =>
   z.object({
     date: z.date({ error: 'Required' }),
@@ -63,7 +65,7 @@ export const CalendarCustomization = () => {
             name="date"
             placeholder="DD/MM/YYYY"
             calendarProps={{
-              startMonth: new Date(),
+              startMonth: today,
             }}
           />
           <FormFieldHelper>Help</FormFieldHelper>

@@ -8,6 +8,8 @@ export default {
 } satisfies Meta;
 
 const now = new Date();
+const inFiveDays = new Date(now);
+inFiveDays.setDate(inFiveDays.getDate() + 5);
 
 const mockStop = (
   id: string,
@@ -151,7 +153,7 @@ export const ActiveCommute = () => {
 
   const commute: CommuteEnriched = {
     ...baseCommute,
-    date: new Date(),
+    date: now,
     stops: [soonStop('stop-1', 0), soonStop('stop-2', 1)],
   };
 
@@ -167,12 +169,9 @@ export const ActiveCommute = () => {
 };
 
 export const FutureCommute = () => {
-  const futureDate = new Date();
-  futureDate.setDate(futureDate.getDate() + 5);
-
   const commute: CommuteEnriched = {
     ...baseCommute,
-    date: futureDate,
+    date: inFiveDays,
   };
 
   return (

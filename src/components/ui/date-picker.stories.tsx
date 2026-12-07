@@ -18,6 +18,8 @@ export default {
   title: 'UI/DatePicker',
 };
 
+const today = new Date();
+
 export const Default = () => {
   const [date, setDate] = useState<Date | null>();
 
@@ -32,8 +34,8 @@ export const CalendarCustomization = () => {
       onChange={(value) => setDate(value)}
       value={date}
       calendarProps={{
-        startMonth: new Date(),
-        endMonth: new Date(),
+        startMonth: today,
+        endMonth: today,
       }}
     />
   );

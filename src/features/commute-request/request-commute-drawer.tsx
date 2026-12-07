@@ -1,7 +1,7 @@
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMutation } from '@tanstack/react-query';
 import { useNavigate, useParams } from '@tanstack/react-router';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
@@ -43,8 +43,11 @@ export const RequestCommuteDrawer = ({
   const { t } = useTranslation(['commute']);
   const navigate = useNavigate();
   const { orgSlug } = useParams({ strict: false });
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
+  const [today] = useState(() => {
+    const date = new Date();
+    date.setHours(0, 0, 0, 0);
+    return date;
+  });
 
   const form = useForm<FormFieldsCommuteRequest>({
     resolver: zodResolver(zFormFieldsCommuteRequest()),
