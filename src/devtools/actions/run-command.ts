@@ -18,7 +18,7 @@ const ALLOWED_SCRIPTS = [
 const scriptSchema = z.enum(ALLOWED_SCRIPTS);
 
 export const runCommand = createServerFn({ method: 'POST' })
-  .inputValidator(scriptSchema)
+  .validator(scriptSchema)
   .handler(async ({ data: script }): Promise<CommandResult> => {
     const { exec } = await import('node:child_process');
     const { promisify } = await import('node:util');
