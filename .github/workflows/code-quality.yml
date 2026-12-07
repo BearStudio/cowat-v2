@@ -64,7 +64,7 @@ jobs:
     name: 🔬 Tests
     if: github.event.pull_request.draft == false
     timeout-minutes: 10
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.59 cannot install Chromium on ubuntu-latest (26.04)
     env:
       VITE_BASE_URL: http://localhost:3000
       VITE_S3_BUCKET_PUBLIC_URL: 'http://localhost:9000/default'

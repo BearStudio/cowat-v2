@@ -4,7 +4,6 @@ import type { KnipConfig } from 'knip';
 const isProductionMode = process.argv.includes('--production');
 
 const productionEntryPoints = [
-  'src/router.tsx',
   'src/providers.tsx',
   'src/routes/**/*.{ts,tsx}',
   'src/env/*.ts',
@@ -29,8 +28,8 @@ const config: KnipConfig = {
     ...e2eEntryPoints,
   ],
   project: [
-    'src/**/*.{ts,tsx}',
-    'prisma/**/*.ts',
+    'src/**/*.{ts,tsx,css,mdx}',
+    'prisma/**/*.{ts,prisma}',
     'e2e/**/*.ts',
     // Exclude test helpers from production analysis
     '!src/**/*{t,T}estUtils*.{ts,tsx}!',
@@ -45,8 +44,6 @@ const config: KnipConfig = {
   },
   ignoreDependencies: [
     'resize-observer-polyfill', // used in test setup
-    'tailwindcss', // used via CSS @import
-    'tw-animate-css', // used via CSS @import
     // semantic-release plugins loaded via .releaserc
     '@semantic-release/commit-analyzer',
     '@semantic-release/github',
