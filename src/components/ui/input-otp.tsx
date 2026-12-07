@@ -1,4 +1,4 @@
-import { OTPFieldPreview as OTPField } from '@base-ui/react/otp-field';
+import { OTPField } from '@base-ui/react/otp-field';
 import { cva, VariantProps } from 'class-variance-authority';
 import { MinusIcon } from 'lucide-react';
 import * as React from 'react';
