@@ -9,7 +9,7 @@ jobs:
     name: Playwright E2E Tests
     if: github.event.pull_request.draft == false
     timeout-minutes: 30
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.59 cannot install Chromium on ubuntu-latest (26.04)
     env:
       VITE_BASE_URL: http://localhost:3000
       VITE_ENV_NAME: tests
@@ -85,7 +85,7 @@ jobs:
             -p 9001:9001 \
             -e MINIO_ROOT_USER=minioadmin \
             -e MINIO_ROOT_PASSWORD=minioadmin \
-            minio/minio:RELEASE.2025-07-23T15-54-02Z-cpuv1 \
+            pgsty/minio:RELEASE.2026-08-04T00-00-00Z \
             server /data --console-address :9001
 
           # Wait for MinIO to be ready
@@ -97,9 +97,8 @@ jobs:
 
       - name: Setup MinIO bucket
         run: |
-          # Install MinIO client
-          curl -sSL https://dl.min.io/client/mc/release/linux-amd64/mc -o /usr/local/bin/mc
-          chmod +x /usr/local/bin/mc
+          # dl.min.io no longer serves mc (HTTP 410); use the mc bundled in the image
+          mc() { docker exec minio mc "$@"; }
 
           # Configure MinIO client
           mc alias set minio http://localhost:9000 minioadmin minioadmin
