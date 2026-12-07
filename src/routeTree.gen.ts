@@ -9,56 +9,71 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as IndexRouteImport } from './routes/index'
+import { Route as AppRouteRouteImport } from './routes/app/route'
+import { Route as LoginRouteRouteImport } from './routes/login/route'
 import { Route as LogoutRouteImport } from './routes/logout'
 import { Route as ManagerRouteRouteImport } from './routes/manager/route'
-import { Route as LoginRouteRouteImport } from './routes/login/route'
-import { Route as AppRouteRouteImport } from './routes/app/route'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as ManagerIndexRouteImport } from './routes/manager/index'
-import { Route as LoginIndexRouteImport } from './routes/login/index'
-import { Route as AppIndexRouteImport } from './routes/app/index'
-import { Route as InvitationsIdRouteImport } from './routes/invitations/$id'
 import { Route as ApiUploadRouteImport } from './routes/api/upload'
-import { Route as ManagerUsersRouteRouteImport } from './routes/manager/users/route'
-import { Route as ManagerOrganizationsRouteRouteImport } from './routes/manager/organizations/route'
-import { Route as ManagerOrgSlugRouteRouteImport } from './routes/manager/$orgSlug/route'
+import { Route as AppIndexRouteImport } from './routes/app/index'
 import { Route as AppOrgSlugRouteRouteImport } from './routes/app/$orgSlug/route'
-import { Route as ManagerUsersIndexRouteImport } from './routes/manager/users/index'
-import { Route as ManagerOrganizationsIndexRouteImport } from './routes/manager/organizations/index'
-import { Route as ManagerOrgSlugIndexRouteImport } from './routes/manager/$orgSlug/index'
-import { Route as LoginVerifyIndexRouteImport } from './routes/login/verify.index'
-import { Route as LoginErrorIndexRouteImport } from './routes/login/error.index'
-import { Route as AppOrgSlugIndexRouteImport } from './routes/app/$orgSlug/index'
-import { Route as ApiRpcSplatRouteImport } from './routes/api/rpc.$'
-import { Route as ApiRestSplatRouteImport } from './routes/api/rest.$'
-import { Route as ApiOpenapiAuthRouteImport } from './routes/api/openapi/auth'
-import { Route as ApiOpenapiAppRouteImport } from './routes/api/openapi/app'
-import { Route as ApiCronDailyReminderRouteImport } from './routes/api/cron/daily-reminder'
+import { Route as InvitationsIdRouteImport } from './routes/invitations/$id'
+import { Route as LoginIndexRouteImport } from './routes/login/index'
+import { Route as ManagerIndexRouteImport } from './routes/manager/index'
+import { Route as ManagerOrgSlugRouteRouteImport } from './routes/manager/$orgSlug/route'
+import { Route as ManagerOrganizationsRouteRouteImport } from './routes/manager/organizations/route'
+import { Route as ManagerUsersRouteRouteImport } from './routes/manager/users/route'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth.$'
-import { Route as ManagerUsersNewIndexRouteImport } from './routes/manager/users/new.index'
-import { Route as ManagerUsersIdIndexRouteImport } from './routes/manager/users/$id.index'
-import { Route as ManagerOrganizationsNewIndexRouteImport } from './routes/manager/organizations/new.index'
-import { Route as ManagerOrgSlugUsersIndexRouteImport } from './routes/manager/$orgSlug/users/index'
-import { Route as ManagerOrgSlugStatsIndexRouteImport } from './routes/manager/$orgSlug/stats.index'
-import { Route as ManagerOrgSlugAccountIndexRouteImport } from './routes/manager/$orgSlug/account.index'
-import { Route as AppOrgSlugRequestsIndexRouteImport } from './routes/app/$orgSlug/requests/index'
-import { Route as AppOrgSlugCommutesIndexRouteImport } from './routes/app/$orgSlug/commutes/index'
-import { Route as AppOrgSlugAccountIndexRouteImport } from './routes/app/$orgSlug/account/index'
-import { Route as ApiOpenapiAuthSchemaRouteImport } from './routes/api/openapi/auth.schema'
-import { Route as ApiOpenapiAppSchemaRouteImport } from './routes/api/openapi/app.schema'
-import { Route as ApiDevSlackTemplateRouteImport } from './routes/api/dev.slack.$template'
+import { Route as ApiCronDailyReminderRouteImport } from './routes/api/cron/daily-reminder'
+import { Route as ApiOpenapiAppRouteImport } from './routes/api/openapi/app'
+import { Route as ApiOpenapiAuthRouteImport } from './routes/api/openapi/auth'
+import { Route as ApiRestSplatRouteImport } from './routes/api/rest.$'
+import { Route as ApiRpcSplatRouteImport } from './routes/api/rpc.$'
+import { Route as AppOrgSlugIndexRouteImport } from './routes/app/$orgSlug/index'
+import { Route as LoginErrorIndexRouteImport } from './routes/login/error.index'
+import { Route as LoginVerifyIndexRouteImport } from './routes/login/verify.index'
+import { Route as ManagerOrgSlugIndexRouteImport } from './routes/manager/$orgSlug/index'
+import { Route as ManagerOrganizationsIndexRouteImport } from './routes/manager/organizations/index'
+import { Route as ManagerUsersIndexRouteImport } from './routes/manager/users/index'
 import { Route as ApiDevEmailTemplateRouteImport } from './routes/api/dev.email.$template'
-import { Route as ManagerUsersIdUpdateIndexRouteImport } from './routes/manager/users/$id.update.index'
-import { Route as ManagerOrgSlugUsersNewIndexRouteImport } from './routes/manager/$orgSlug/users/new.index'
-import { Route as ManagerOrgSlugUsersIdIndexRouteImport } from './routes/manager/$orgSlug/users/$id.index'
-import { Route as AppOrgSlugCommutesNewIndexRouteImport } from './routes/app/$orgSlug/commutes/new.index'
-import { Route as AppOrgSlugAccountLocationsIndexRouteImport } from './routes/app/$orgSlug/account/locations/index'
+import { Route as ApiDevSlackTemplateRouteImport } from './routes/api/dev.slack.$template'
+import { Route as ApiOpenapiAppSchemaRouteImport } from './routes/api/openapi/app.schema'
+import { Route as ApiOpenapiAuthSchemaRouteImport } from './routes/api/openapi/auth.schema'
+import { Route as AppOrgSlugAccountIndexRouteImport } from './routes/app/$orgSlug/account/index'
+import { Route as AppOrgSlugCommutesIndexRouteImport } from './routes/app/$orgSlug/commutes/index'
+import { Route as AppOrgSlugRequestsIndexRouteImport } from './routes/app/$orgSlug/requests/index'
+import { Route as ManagerOrgSlugAccountIndexRouteImport } from './routes/manager/$orgSlug/account.index'
+import { Route as ManagerOrgSlugStatsIndexRouteImport } from './routes/manager/$orgSlug/stats.index'
+import { Route as ManagerOrgSlugUsersIndexRouteImport } from './routes/manager/$orgSlug/users/index'
+import { Route as ManagerOrganizationsNewIndexRouteImport } from './routes/manager/organizations/new.index'
+import { Route as ManagerUsersIdIndexRouteImport } from './routes/manager/users/$id.index'
+import { Route as ManagerUsersNewIndexRouteImport } from './routes/manager/users/new.index'
 import { Route as AppOrgSlugAccountCommuteTemplatesIndexRouteImport } from './routes/app/$orgSlug/account/commute-templates/index'
-import { Route as ManagerOrgSlugUsersIdUpdateIndexRouteImport } from './routes/manager/$orgSlug/users/$id.update.index'
-import { Route as AppOrgSlugCommutesIdUpdateIndexRouteImport } from './routes/app/$orgSlug/commutes/$id.update.index'
+import { Route as AppOrgSlugAccountLocationsIndexRouteImport } from './routes/app/$orgSlug/account/locations/index'
+import { Route as AppOrgSlugCommutesNewIndexRouteImport } from './routes/app/$orgSlug/commutes/new.index'
+import { Route as ManagerOrgSlugUsersIdIndexRouteImport } from './routes/manager/$orgSlug/users/$id.index'
+import { Route as ManagerOrgSlugUsersNewIndexRouteImport } from './routes/manager/$orgSlug/users/new.index'
+import { Route as ManagerUsersIdUpdateIndexRouteImport } from './routes/manager/users/$id.update.index'
 import { Route as AppOrgSlugAccountCommuteTemplatesNewIndexRouteImport } from './routes/app/$orgSlug/account/commute-templates/new.index'
+import { Route as AppOrgSlugCommutesIdUpdateIndexRouteImport } from './routes/app/$orgSlug/commutes/$id.update.index'
+import { Route as ManagerOrgSlugUsersIdUpdateIndexRouteImport } from './routes/manager/$orgSlug/users/$id.update.index'
 import { Route as AppOrgSlugAccountCommuteTemplatesIdUpdateIndexRouteImport } from './routes/app/$orgSlug/account/commute-templates/$id.update.index'
 
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppRouteRoute = AppRouteRouteImport.update({
+  id: '/app',
+  path: '/app',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRouteRoute = LoginRouteRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LogoutRoute = LogoutRouteImport.update({
   id: '/logout',
   path: '/logout',
@@ -69,34 +84,19 @@ const ManagerRouteRoute = ManagerRouteRouteImport.update({
   path: '/manager',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LoginRouteRoute = LoginRouteRouteImport.update({
-  id: '/login',
-  path: '/login',
+const ApiUploadRoute = ApiUploadRouteImport.update({
+  id: '/api/upload',
+  path: '/api/upload',
   getParentRoute: () => rootRouteImport,
-} as any)
-const AppRouteRoute = AppRouteRouteImport.update({
-  id: '/app',
-  path: '/app',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ManagerIndexRoute = ManagerIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => ManagerRouteRoute,
-} as any)
-const LoginIndexRoute = LoginIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => LoginRouteRoute,
 } as any)
 const AppIndexRoute = AppIndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => AppRouteRoute,
+} as any)
+const AppOrgSlugRouteRoute = AppOrgSlugRouteRouteImport.update({
+  id: '/$orgSlug',
+  path: '/$orgSlug',
   getParentRoute: () => AppRouteRoute,
 } as any)
 const InvitationsIdRoute = InvitationsIdRouteImport.update({
@@ -104,14 +104,19 @@ const InvitationsIdRoute = InvitationsIdRouteImport.update({
   path: '/invitations/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiUploadRoute = ApiUploadRouteImport.update({
-  id: '/api/upload',
-  path: '/api/upload',
-  getParentRoute: () => rootRouteImport,
+const LoginIndexRoute = LoginIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => LoginRouteRoute,
 } as any)
-const ManagerUsersRouteRoute = ManagerUsersRouteRouteImport.update({
-  id: '/users',
-  path: '/users',
+const ManagerIndexRoute = ManagerIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ManagerRouteRoute,
+} as any)
+const ManagerOrgSlugRouteRoute = ManagerOrgSlugRouteRouteImport.update({
+  id: '/$orgSlug',
+  path: '/$orgSlug',
   getParentRoute: () => ManagerRouteRoute,
 } as any)
 const ManagerOrganizationsRouteRoute =
@@ -120,65 +125,14 @@ const ManagerOrganizationsRouteRoute =
     path: '/organizations',
     getParentRoute: () => ManagerRouteRoute,
   } as any)
-const ManagerOrgSlugRouteRoute = ManagerOrgSlugRouteRouteImport.update({
-  id: '/$orgSlug',
-  path: '/$orgSlug',
+const ManagerUsersRouteRoute = ManagerUsersRouteRouteImport.update({
+  id: '/users',
+  path: '/users',
   getParentRoute: () => ManagerRouteRoute,
 } as any)
-const AppOrgSlugRouteRoute = AppOrgSlugRouteRouteImport.update({
-  id: '/$orgSlug',
-  path: '/$orgSlug',
-  getParentRoute: () => AppRouteRoute,
-} as any)
-const ManagerUsersIndexRoute = ManagerUsersIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => ManagerUsersRouteRoute,
-} as any)
-const ManagerOrganizationsIndexRoute =
-  ManagerOrganizationsIndexRouteImport.update({
-    id: '/',
-    path: '/',
-    getParentRoute: () => ManagerOrganizationsRouteRoute,
-  } as any)
-const ManagerOrgSlugIndexRoute = ManagerOrgSlugIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => ManagerOrgSlugRouteRoute,
-} as any)
-const LoginVerifyIndexRoute = LoginVerifyIndexRouteImport.update({
-  id: '/verify/',
-  path: '/verify/',
-  getParentRoute: () => LoginRouteRoute,
-} as any)
-const LoginErrorIndexRoute = LoginErrorIndexRouteImport.update({
-  id: '/error/',
-  path: '/error/',
-  getParentRoute: () => LoginRouteRoute,
-} as any)
-const AppOrgSlugIndexRoute = AppOrgSlugIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => AppOrgSlugRouteRoute,
-} as any)
-const ApiRpcSplatRoute = ApiRpcSplatRouteImport.update({
-  id: '/api/rpc/$',
-  path: '/api/rpc/$',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiRestSplatRoute = ApiRestSplatRouteImport.update({
-  id: '/api/rest/$',
-  path: '/api/rest/$',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiOpenapiAuthRoute = ApiOpenapiAuthRouteImport.update({
-  id: '/api/openapi/auth',
-  path: '/api/openapi/auth',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiOpenapiAppRoute = ApiOpenapiAppRouteImport.update({
-  id: '/api/openapi/app',
-  path: '/api/openapi/app',
+const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
+  id: '/api/auth/$',
+  path: '/api/auth/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiCronDailyReminderRoute = ApiCronDailyReminderRouteImport.update({
@@ -186,31 +140,96 @@ const ApiCronDailyReminderRoute = ApiCronDailyReminderRouteImport.update({
   path: '/api/cron/daily-reminder',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
-  id: '/api/auth/$',
-  path: '/api/auth/$',
+const ApiOpenapiAppRoute = ApiOpenapiAppRouteImport.update({
+  id: '/api/openapi/app',
+  path: '/api/openapi/app',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ManagerUsersNewIndexRoute = ManagerUsersNewIndexRouteImport.update({
-  id: '/new/',
-  path: '/new/',
-  getParentRoute: () => ManagerUsersRouteRoute,
+const ApiOpenapiAuthRoute = ApiOpenapiAuthRouteImport.update({
+  id: '/api/openapi/auth',
+  path: '/api/openapi/auth',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const ManagerUsersIdIndexRoute = ManagerUsersIdIndexRouteImport.update({
-  id: '/$id/',
-  path: '/$id/',
-  getParentRoute: () => ManagerUsersRouteRoute,
+const ApiRestSplatRoute = ApiRestSplatRouteImport.update({
+  id: '/api/rest/$',
+  path: '/api/rest/$',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const ManagerOrganizationsNewIndexRoute =
-  ManagerOrganizationsNewIndexRouteImport.update({
-    id: '/new/',
-    path: '/new/',
+const ApiRpcSplatRoute = ApiRpcSplatRouteImport.update({
+  id: '/api/rpc/$',
+  path: '/api/rpc/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppOrgSlugIndexRoute = AppOrgSlugIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppOrgSlugRouteRoute,
+} as any)
+const LoginErrorIndexRoute = LoginErrorIndexRouteImport.update({
+  id: '/error/',
+  path: '/error/',
+  getParentRoute: () => LoginRouteRoute,
+} as any)
+const LoginVerifyIndexRoute = LoginVerifyIndexRouteImport.update({
+  id: '/verify/',
+  path: '/verify/',
+  getParentRoute: () => LoginRouteRoute,
+} as any)
+const ManagerOrgSlugIndexRoute = ManagerOrgSlugIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ManagerOrgSlugRouteRoute,
+} as any)
+const ManagerOrganizationsIndexRoute =
+  ManagerOrganizationsIndexRouteImport.update({
+    id: '/',
+    path: '/',
     getParentRoute: () => ManagerOrganizationsRouteRoute,
   } as any)
-const ManagerOrgSlugUsersIndexRoute =
-  ManagerOrgSlugUsersIndexRouteImport.update({
-    id: '/users/',
-    path: '/users/',
+const ManagerUsersIndexRoute = ManagerUsersIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ManagerUsersRouteRoute,
+} as any)
+const ApiDevEmailTemplateRoute = ApiDevEmailTemplateRouteImport.update({
+  id: '/api/dev/email/$template',
+  path: '/api/dev/email/$template',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiDevSlackTemplateRoute = ApiDevSlackTemplateRouteImport.update({
+  id: '/api/dev/slack/$template',
+  path: '/api/dev/slack/$template',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiOpenapiAppSchemaRoute = ApiOpenapiAppSchemaRouteImport.update({
+  id: '/schema',
+  path: '/schema',
+  getParentRoute: () => ApiOpenapiAppRoute,
+} as any)
+const ApiOpenapiAuthSchemaRoute = ApiOpenapiAuthSchemaRouteImport.update({
+  id: '/schema',
+  path: '/schema',
+  getParentRoute: () => ApiOpenapiAuthRoute,
+} as any)
+const AppOrgSlugAccountIndexRoute = AppOrgSlugAccountIndexRouteImport.update({
+  id: '/account/',
+  path: '/account/',
+  getParentRoute: () => AppOrgSlugRouteRoute,
+} as any)
+const AppOrgSlugCommutesIndexRoute = AppOrgSlugCommutesIndexRouteImport.update({
+  id: '/commutes/',
+  path: '/commutes/',
+  getParentRoute: () => AppOrgSlugRouteRoute,
+} as any)
+const AppOrgSlugRequestsIndexRoute = AppOrgSlugRequestsIndexRouteImport.update({
+  id: '/requests/',
+  path: '/requests/',
+  getParentRoute: () => AppOrgSlugRouteRoute,
+} as any)
+const ManagerOrgSlugAccountIndexRoute =
+  ManagerOrgSlugAccountIndexRouteImport.update({
+    id: '/account/',
+    path: '/account/',
     getParentRoute: () => ManagerOrgSlugRouteRoute,
   } as any)
 const ManagerOrgSlugStatsIndexRoute =
@@ -219,69 +238,32 @@ const ManagerOrgSlugStatsIndexRoute =
     path: '/stats/',
     getParentRoute: () => ManagerOrgSlugRouteRoute,
   } as any)
-const ManagerOrgSlugAccountIndexRoute =
-  ManagerOrgSlugAccountIndexRouteImport.update({
-    id: '/account/',
-    path: '/account/',
+const ManagerOrgSlugUsersIndexRoute =
+  ManagerOrgSlugUsersIndexRouteImport.update({
+    id: '/users/',
+    path: '/users/',
     getParentRoute: () => ManagerOrgSlugRouteRoute,
   } as any)
-const AppOrgSlugRequestsIndexRoute = AppOrgSlugRequestsIndexRouteImport.update({
-  id: '/requests/',
-  path: '/requests/',
-  getParentRoute: () => AppOrgSlugRouteRoute,
-} as any)
-const AppOrgSlugCommutesIndexRoute = AppOrgSlugCommutesIndexRouteImport.update({
-  id: '/commutes/',
-  path: '/commutes/',
-  getParentRoute: () => AppOrgSlugRouteRoute,
-} as any)
-const AppOrgSlugAccountIndexRoute = AppOrgSlugAccountIndexRouteImport.update({
-  id: '/account/',
-  path: '/account/',
-  getParentRoute: () => AppOrgSlugRouteRoute,
-} as any)
-const ApiOpenapiAuthSchemaRoute = ApiOpenapiAuthSchemaRouteImport.update({
-  id: '/schema',
-  path: '/schema',
-  getParentRoute: () => ApiOpenapiAuthRoute,
-} as any)
-const ApiOpenapiAppSchemaRoute = ApiOpenapiAppSchemaRouteImport.update({
-  id: '/schema',
-  path: '/schema',
-  getParentRoute: () => ApiOpenapiAppRoute,
-} as any)
-const ApiDevSlackTemplateRoute = ApiDevSlackTemplateRouteImport.update({
-  id: '/api/dev/slack/$template',
-  path: '/api/dev/slack/$template',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiDevEmailTemplateRoute = ApiDevEmailTemplateRouteImport.update({
-  id: '/api/dev/email/$template',
-  path: '/api/dev/email/$template',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ManagerUsersIdUpdateIndexRoute =
-  ManagerUsersIdUpdateIndexRouteImport.update({
-    id: '/$id/update/',
-    path: '/$id/update/',
-    getParentRoute: () => ManagerUsersRouteRoute,
+const ManagerOrganizationsNewIndexRoute =
+  ManagerOrganizationsNewIndexRouteImport.update({
+    id: '/new/',
+    path: '/new/',
+    getParentRoute: () => ManagerOrganizationsRouteRoute,
   } as any)
-const ManagerOrgSlugUsersNewIndexRoute =
-  ManagerOrgSlugUsersNewIndexRouteImport.update({
-    id: '/users/new/',
-    path: '/users/new/',
-    getParentRoute: () => ManagerOrgSlugRouteRoute,
-  } as any)
-const ManagerOrgSlugUsersIdIndexRoute =
-  ManagerOrgSlugUsersIdIndexRouteImport.update({
-    id: '/users/$id/',
-    path: '/users/$id/',
-    getParentRoute: () => ManagerOrgSlugRouteRoute,
-  } as any)
-const AppOrgSlugCommutesNewIndexRoute =
-  AppOrgSlugCommutesNewIndexRouteImport.update({
-    id: '/commutes/new/',
-    path: '/commutes/new/',
+const ManagerUsersIdIndexRoute = ManagerUsersIdIndexRouteImport.update({
+  id: '/$id/',
+  path: '/$id/',
+  getParentRoute: () => ManagerUsersRouteRoute,
+} as any)
+const ManagerUsersNewIndexRoute = ManagerUsersNewIndexRouteImport.update({
+  id: '/new/',
+  path: '/new/',
+  getParentRoute: () => ManagerUsersRouteRoute,
+} as any)
+const AppOrgSlugAccountCommuteTemplatesIndexRoute =
+  AppOrgSlugAccountCommuteTemplatesIndexRouteImport.update({
+    id: '/account/commute-templates/',
+    path: '/account/commute-templates/',
     getParentRoute: () => AppOrgSlugRouteRoute,
   } as any)
 const AppOrgSlugAccountLocationsIndexRoute =
@@ -290,17 +272,35 @@ const AppOrgSlugAccountLocationsIndexRoute =
     path: '/account/locations/',
     getParentRoute: () => AppOrgSlugRouteRoute,
   } as any)
-const AppOrgSlugAccountCommuteTemplatesIndexRoute =
-  AppOrgSlugAccountCommuteTemplatesIndexRouteImport.update({
-    id: '/account/commute-templates/',
-    path: '/account/commute-templates/',
+const AppOrgSlugCommutesNewIndexRoute =
+  AppOrgSlugCommutesNewIndexRouteImport.update({
+    id: '/commutes/new/',
+    path: '/commutes/new/',
     getParentRoute: () => AppOrgSlugRouteRoute,
   } as any)
-const ManagerOrgSlugUsersIdUpdateIndexRoute =
-  ManagerOrgSlugUsersIdUpdateIndexRouteImport.update({
-    id: '/users/$id/update/',
-    path: '/users/$id/update/',
+const ManagerOrgSlugUsersIdIndexRoute =
+  ManagerOrgSlugUsersIdIndexRouteImport.update({
+    id: '/users/$id/',
+    path: '/users/$id/',
     getParentRoute: () => ManagerOrgSlugRouteRoute,
+  } as any)
+const ManagerOrgSlugUsersNewIndexRoute =
+  ManagerOrgSlugUsersNewIndexRouteImport.update({
+    id: '/users/new/',
+    path: '/users/new/',
+    getParentRoute: () => ManagerOrgSlugRouteRoute,
+  } as any)
+const ManagerUsersIdUpdateIndexRoute =
+  ManagerUsersIdUpdateIndexRouteImport.update({
+    id: '/$id/update/',
+    path: '/$id/update/',
+    getParentRoute: () => ManagerUsersRouteRoute,
+  } as any)
+const AppOrgSlugAccountCommuteTemplatesNewIndexRoute =
+  AppOrgSlugAccountCommuteTemplatesNewIndexRouteImport.update({
+    id: '/account/commute-templates/new/',
+    path: '/account/commute-templates/new/',
+    getParentRoute: () => AppOrgSlugRouteRoute,
   } as any)
 const AppOrgSlugCommutesIdUpdateIndexRoute =
   AppOrgSlugCommutesIdUpdateIndexRouteImport.update({
@@ -308,11 +308,11 @@ const AppOrgSlugCommutesIdUpdateIndexRoute =
     path: '/commutes/$id/update/',
     getParentRoute: () => AppOrgSlugRouteRoute,
   } as any)
-const AppOrgSlugAccountCommuteTemplatesNewIndexRoute =
-  AppOrgSlugAccountCommuteTemplatesNewIndexRouteImport.update({
-    id: '/account/commute-templates/new/',
-    path: '/account/commute-templates/new/',
-    getParentRoute: () => AppOrgSlugRouteRoute,
+const ManagerOrgSlugUsersIdUpdateIndexRoute =
+  ManagerOrgSlugUsersIdUpdateIndexRouteImport.update({
+    id: '/users/$id/update/',
+    path: '/users/$id/update/',
+    getParentRoute: () => ManagerOrgSlugRouteRoute,
   } as any)
 const AppOrgSlugAccountCommuteTemplatesIdUpdateIndexRoute =
   AppOrgSlugAccountCommuteTemplatesIdUpdateIndexRouteImport.update({
@@ -637,6 +637,27 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app': {
+      id: '/app'
+      path: '/app'
+      fullPath: '/app'
+      preLoaderRoute: typeof AppRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/logout': {
       id: '/logout'
       path: '/logout'
@@ -651,46 +672,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ManagerRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteRouteImport
+    '/api/upload': {
+      id: '/api/upload'
+      path: '/api/upload'
+      fullPath: '/api/upload'
+      preLoaderRoute: typeof ApiUploadRouteImport
       parentRoute: typeof rootRouteImport
-    }
-    '/app': {
-      id: '/app'
-      path: '/app'
-      fullPath: '/app'
-      preLoaderRoute: typeof AppRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/manager/': {
-      id: '/manager/'
-      path: '/'
-      fullPath: '/manager/'
-      preLoaderRoute: typeof ManagerIndexRouteImport
-      parentRoute: typeof ManagerRouteRoute
-    }
-    '/login/': {
-      id: '/login/'
-      path: '/'
-      fullPath: '/login/'
-      preLoaderRoute: typeof LoginIndexRouteImport
-      parentRoute: typeof LoginRouteRoute
     }
     '/app/': {
       id: '/app/'
       path: '/'
       fullPath: '/app/'
       preLoaderRoute: typeof AppIndexRouteImport
+      parentRoute: typeof AppRouteRoute
+    }
+    '/app/$orgSlug': {
+      id: '/app/$orgSlug'
+      path: '/$orgSlug'
+      fullPath: '/app/$orgSlug'
+      preLoaderRoute: typeof AppOrgSlugRouteRouteImport
       parentRoute: typeof AppRouteRoute
     }
     '/invitations/$id': {
@@ -700,25 +700,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InvitationsIdRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/upload': {
-      id: '/api/upload'
-      path: '/api/upload'
-      fullPath: '/api/upload'
-      preLoaderRoute: typeof ApiUploadRouteImport
-      parentRoute: typeof rootRouteImport
+    '/login/': {
+      id: '/login/'
+      path: '/'
+      fullPath: '/login/'
+      preLoaderRoute: typeof LoginIndexRouteImport
+      parentRoute: typeof LoginRouteRoute
     }
-    '/manager/users': {
-      id: '/manager/users'
-      path: '/users'
-      fullPath: '/manager/users'
-      preLoaderRoute: typeof ManagerUsersRouteRouteImport
-      parentRoute: typeof ManagerRouteRoute
-    }
-    '/manager/organizations': {
-      id: '/manager/organizations'
-      path: '/organizations'
-      fullPath: '/manager/organizations'
-      preLoaderRoute: typeof ManagerOrganizationsRouteRouteImport
+    '/manager/': {
+      id: '/manager/'
+      path: '/'
+      fullPath: '/manager/'
+      preLoaderRoute: typeof ManagerIndexRouteImport
       parentRoute: typeof ManagerRouteRoute
     }
     '/manager/$orgSlug': {
@@ -728,81 +721,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ManagerOrgSlugRouteRouteImport
       parentRoute: typeof ManagerRouteRoute
     }
-    '/app/$orgSlug': {
-      id: '/app/$orgSlug'
-      path: '/$orgSlug'
-      fullPath: '/app/$orgSlug'
-      preLoaderRoute: typeof AppOrgSlugRouteRouteImport
-      parentRoute: typeof AppRouteRoute
+    '/manager/organizations': {
+      id: '/manager/organizations'
+      path: '/organizations'
+      fullPath: '/manager/organizations'
+      preLoaderRoute: typeof ManagerOrganizationsRouteRouteImport
+      parentRoute: typeof ManagerRouteRoute
     }
-    '/manager/users/': {
-      id: '/manager/users/'
-      path: '/'
-      fullPath: '/manager/users/'
-      preLoaderRoute: typeof ManagerUsersIndexRouteImport
-      parentRoute: typeof ManagerUsersRouteRoute
+    '/manager/users': {
+      id: '/manager/users'
+      path: '/users'
+      fullPath: '/manager/users'
+      preLoaderRoute: typeof ManagerUsersRouteRouteImport
+      parentRoute: typeof ManagerRouteRoute
     }
-    '/manager/organizations/': {
-      id: '/manager/organizations/'
-      path: '/'
-      fullPath: '/manager/organizations/'
-      preLoaderRoute: typeof ManagerOrganizationsIndexRouteImport
-      parentRoute: typeof ManagerOrganizationsRouteRoute
-    }
-    '/manager/$orgSlug/': {
-      id: '/manager/$orgSlug/'
-      path: '/'
-      fullPath: '/manager/$orgSlug/'
-      preLoaderRoute: typeof ManagerOrgSlugIndexRouteImport
-      parentRoute: typeof ManagerOrgSlugRouteRoute
-    }
-    '/login/verify/': {
-      id: '/login/verify/'
-      path: '/verify'
-      fullPath: '/login/verify/'
-      preLoaderRoute: typeof LoginVerifyIndexRouteImport
-      parentRoute: typeof LoginRouteRoute
-    }
-    '/login/error/': {
-      id: '/login/error/'
-      path: '/error'
-      fullPath: '/login/error/'
-      preLoaderRoute: typeof LoginErrorIndexRouteImport
-      parentRoute: typeof LoginRouteRoute
-    }
-    '/app/$orgSlug/': {
-      id: '/app/$orgSlug/'
-      path: '/'
-      fullPath: '/app/$orgSlug/'
-      preLoaderRoute: typeof AppOrgSlugIndexRouteImport
-      parentRoute: typeof AppOrgSlugRouteRoute
-    }
-    '/api/rpc/$': {
-      id: '/api/rpc/$'
-      path: '/api/rpc/$'
-      fullPath: '/api/rpc/$'
-      preLoaderRoute: typeof ApiRpcSplatRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/rest/$': {
-      id: '/api/rest/$'
-      path: '/api/rest/$'
-      fullPath: '/api/rest/$'
-      preLoaderRoute: typeof ApiRestSplatRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/openapi/auth': {
-      id: '/api/openapi/auth'
-      path: '/api/openapi/auth'
-      fullPath: '/api/openapi/auth'
-      preLoaderRoute: typeof ApiOpenapiAuthRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/openapi/app': {
-      id: '/api/openapi/app'
-      path: '/api/openapi/app'
-      fullPath: '/api/openapi/app'
-      preLoaderRoute: typeof ApiOpenapiAppRouteImport
+    '/api/auth/$': {
+      id: '/api/auth/$'
+      path: '/api/auth/$'
+      fullPath: '/api/auth/$'
+      preLoaderRoute: typeof ApiAuthSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/cron/daily-reminder': {
@@ -812,60 +749,109 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiCronDailyReminderRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/auth/$': {
-      id: '/api/auth/$'
-      path: '/api/auth/$'
-      fullPath: '/api/auth/$'
-      preLoaderRoute: typeof ApiAuthSplatRouteImport
+    '/api/openapi/app': {
+      id: '/api/openapi/app'
+      path: '/api/openapi/app'
+      fullPath: '/api/openapi/app'
+      preLoaderRoute: typeof ApiOpenapiAppRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/manager/users/new/': {
-      id: '/manager/users/new/'
-      path: '/new'
-      fullPath: '/manager/users/new/'
-      preLoaderRoute: typeof ManagerUsersNewIndexRouteImport
-      parentRoute: typeof ManagerUsersRouteRoute
+    '/api/openapi/auth': {
+      id: '/api/openapi/auth'
+      path: '/api/openapi/auth'
+      fullPath: '/api/openapi/auth'
+      preLoaderRoute: typeof ApiOpenapiAuthRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/manager/users/$id/': {
-      id: '/manager/users/$id/'
-      path: '/$id'
-      fullPath: '/manager/users/$id/'
-      preLoaderRoute: typeof ManagerUsersIdIndexRouteImport
-      parentRoute: typeof ManagerUsersRouteRoute
+    '/api/rest/$': {
+      id: '/api/rest/$'
+      path: '/api/rest/$'
+      fullPath: '/api/rest/$'
+      preLoaderRoute: typeof ApiRestSplatRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/manager/organizations/new/': {
-      id: '/manager/organizations/new/'
-      path: '/new'
-      fullPath: '/manager/organizations/new/'
-      preLoaderRoute: typeof ManagerOrganizationsNewIndexRouteImport
+    '/api/rpc/$': {
+      id: '/api/rpc/$'
+      path: '/api/rpc/$'
+      fullPath: '/api/rpc/$'
+      preLoaderRoute: typeof ApiRpcSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app/$orgSlug/': {
+      id: '/app/$orgSlug/'
+      path: '/'
+      fullPath: '/app/$orgSlug/'
+      preLoaderRoute: typeof AppOrgSlugIndexRouteImport
+      parentRoute: typeof AppOrgSlugRouteRoute
+    }
+    '/login/error/': {
+      id: '/login/error/'
+      path: '/error'
+      fullPath: '/login/error/'
+      preLoaderRoute: typeof LoginErrorIndexRouteImport
+      parentRoute: typeof LoginRouteRoute
+    }
+    '/login/verify/': {
+      id: '/login/verify/'
+      path: '/verify'
+      fullPath: '/login/verify/'
+      preLoaderRoute: typeof LoginVerifyIndexRouteImport
+      parentRoute: typeof LoginRouteRoute
+    }
+    '/manager/$orgSlug/': {
+      id: '/manager/$orgSlug/'
+      path: '/'
+      fullPath: '/manager/$orgSlug/'
+      preLoaderRoute: typeof ManagerOrgSlugIndexRouteImport
+      parentRoute: typeof ManagerOrgSlugRouteRoute
+    }
+    '/manager/organizations/': {
+      id: '/manager/organizations/'
+      path: '/'
+      fullPath: '/manager/organizations/'
+      preLoaderRoute: typeof ManagerOrganizationsIndexRouteImport
       parentRoute: typeof ManagerOrganizationsRouteRoute
     }
-    '/manager/$orgSlug/users/': {
-      id: '/manager/$orgSlug/users/'
-      path: '/users'
-      fullPath: '/manager/$orgSlug/users/'
-      preLoaderRoute: typeof ManagerOrgSlugUsersIndexRouteImport
-      parentRoute: typeof ManagerOrgSlugRouteRoute
+    '/manager/users/': {
+      id: '/manager/users/'
+      path: '/'
+      fullPath: '/manager/users/'
+      preLoaderRoute: typeof ManagerUsersIndexRouteImport
+      parentRoute: typeof ManagerUsersRouteRoute
     }
-    '/manager/$orgSlug/stats/': {
-      id: '/manager/$orgSlug/stats/'
-      path: '/stats'
-      fullPath: '/manager/$orgSlug/stats/'
-      preLoaderRoute: typeof ManagerOrgSlugStatsIndexRouteImport
-      parentRoute: typeof ManagerOrgSlugRouteRoute
+    '/api/dev/email/$template': {
+      id: '/api/dev/email/$template'
+      path: '/api/dev/email/$template'
+      fullPath: '/api/dev/email/$template'
+      preLoaderRoute: typeof ApiDevEmailTemplateRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/manager/$orgSlug/account/': {
-      id: '/manager/$orgSlug/account/'
+    '/api/dev/slack/$template': {
+      id: '/api/dev/slack/$template'
+      path: '/api/dev/slack/$template'
+      fullPath: '/api/dev/slack/$template'
+      preLoaderRoute: typeof ApiDevSlackTemplateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/openapi/app/schema': {
+      id: '/api/openapi/app/schema'
+      path: '/schema'
+      fullPath: '/api/openapi/app/schema'
+      preLoaderRoute: typeof ApiOpenapiAppSchemaRouteImport
+      parentRoute: typeof ApiOpenapiAppRoute
+    }
+    '/api/openapi/auth/schema': {
+      id: '/api/openapi/auth/schema'
+      path: '/schema'
+      fullPath: '/api/openapi/auth/schema'
+      preLoaderRoute: typeof ApiOpenapiAuthSchemaRouteImport
+      parentRoute: typeof ApiOpenapiAuthRoute
+    }
+    '/app/$orgSlug/account/': {
+      id: '/app/$orgSlug/account/'
       path: '/account'
-      fullPath: '/manager/$orgSlug/account/'
-      preLoaderRoute: typeof ManagerOrgSlugAccountIndexRouteImport
-      parentRoute: typeof ManagerOrgSlugRouteRoute
-    }
-    '/app/$orgSlug/requests/': {
-      id: '/app/$orgSlug/requests/'
-      path: '/requests'
-      fullPath: '/app/$orgSlug/requests/'
-      preLoaderRoute: typeof AppOrgSlugRequestsIndexRouteImport
+      fullPath: '/app/$orgSlug/account/'
+      preLoaderRoute: typeof AppOrgSlugAccountIndexRouteImport
       parentRoute: typeof AppOrgSlugRouteRoute
     }
     '/app/$orgSlug/commutes/': {
@@ -875,67 +861,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppOrgSlugCommutesIndexRouteImport
       parentRoute: typeof AppOrgSlugRouteRoute
     }
-    '/app/$orgSlug/account/': {
-      id: '/app/$orgSlug/account/'
-      path: '/account'
-      fullPath: '/app/$orgSlug/account/'
-      preLoaderRoute: typeof AppOrgSlugAccountIndexRouteImport
+    '/app/$orgSlug/requests/': {
+      id: '/app/$orgSlug/requests/'
+      path: '/requests'
+      fullPath: '/app/$orgSlug/requests/'
+      preLoaderRoute: typeof AppOrgSlugRequestsIndexRouteImport
       parentRoute: typeof AppOrgSlugRouteRoute
     }
-    '/api/openapi/auth/schema': {
-      id: '/api/openapi/auth/schema'
-      path: '/schema'
-      fullPath: '/api/openapi/auth/schema'
-      preLoaderRoute: typeof ApiOpenapiAuthSchemaRouteImport
-      parentRoute: typeof ApiOpenapiAuthRoute
+    '/manager/$orgSlug/account/': {
+      id: '/manager/$orgSlug/account/'
+      path: '/account'
+      fullPath: '/manager/$orgSlug/account/'
+      preLoaderRoute: typeof ManagerOrgSlugAccountIndexRouteImport
+      parentRoute: typeof ManagerOrgSlugRouteRoute
     }
-    '/api/openapi/app/schema': {
-      id: '/api/openapi/app/schema'
-      path: '/schema'
-      fullPath: '/api/openapi/app/schema'
-      preLoaderRoute: typeof ApiOpenapiAppSchemaRouteImport
-      parentRoute: typeof ApiOpenapiAppRoute
+    '/manager/$orgSlug/stats/': {
+      id: '/manager/$orgSlug/stats/'
+      path: '/stats'
+      fullPath: '/manager/$orgSlug/stats/'
+      preLoaderRoute: typeof ManagerOrgSlugStatsIndexRouteImport
+      parentRoute: typeof ManagerOrgSlugRouteRoute
     }
-    '/api/dev/slack/$template': {
-      id: '/api/dev/slack/$template'
-      path: '/api/dev/slack/$template'
-      fullPath: '/api/dev/slack/$template'
-      preLoaderRoute: typeof ApiDevSlackTemplateRouteImport
-      parentRoute: typeof rootRouteImport
+    '/manager/$orgSlug/users/': {
+      id: '/manager/$orgSlug/users/'
+      path: '/users'
+      fullPath: '/manager/$orgSlug/users/'
+      preLoaderRoute: typeof ManagerOrgSlugUsersIndexRouteImport
+      parentRoute: typeof ManagerOrgSlugRouteRoute
     }
-    '/api/dev/email/$template': {
-      id: '/api/dev/email/$template'
-      path: '/api/dev/email/$template'
-      fullPath: '/api/dev/email/$template'
-      preLoaderRoute: typeof ApiDevEmailTemplateRouteImport
-      parentRoute: typeof rootRouteImport
+    '/manager/organizations/new/': {
+      id: '/manager/organizations/new/'
+      path: '/new'
+      fullPath: '/manager/organizations/new/'
+      preLoaderRoute: typeof ManagerOrganizationsNewIndexRouteImport
+      parentRoute: typeof ManagerOrganizationsRouteRoute
     }
-    '/manager/users/$id/update/': {
-      id: '/manager/users/$id/update/'
-      path: '/$id/update'
-      fullPath: '/manager/users/$id/update/'
-      preLoaderRoute: typeof ManagerUsersIdUpdateIndexRouteImport
+    '/manager/users/$id/': {
+      id: '/manager/users/$id/'
+      path: '/$id'
+      fullPath: '/manager/users/$id/'
+      preLoaderRoute: typeof ManagerUsersIdIndexRouteImport
       parentRoute: typeof ManagerUsersRouteRoute
     }
-    '/manager/$orgSlug/users/new/': {
-      id: '/manager/$orgSlug/users/new/'
-      path: '/users/new'
-      fullPath: '/manager/$orgSlug/users/new/'
-      preLoaderRoute: typeof ManagerOrgSlugUsersNewIndexRouteImport
-      parentRoute: typeof ManagerOrgSlugRouteRoute
+    '/manager/users/new/': {
+      id: '/manager/users/new/'
+      path: '/new'
+      fullPath: '/manager/users/new/'
+      preLoaderRoute: typeof ManagerUsersNewIndexRouteImport
+      parentRoute: typeof ManagerUsersRouteRoute
     }
-    '/manager/$orgSlug/users/$id/': {
-      id: '/manager/$orgSlug/users/$id/'
-      path: '/users/$id'
-      fullPath: '/manager/$orgSlug/users/$id/'
-      preLoaderRoute: typeof ManagerOrgSlugUsersIdIndexRouteImport
-      parentRoute: typeof ManagerOrgSlugRouteRoute
-    }
-    '/app/$orgSlug/commutes/new/': {
-      id: '/app/$orgSlug/commutes/new/'
-      path: '/commutes/new'
-      fullPath: '/app/$orgSlug/commutes/new/'
-      preLoaderRoute: typeof AppOrgSlugCommutesNewIndexRouteImport
+    '/app/$orgSlug/account/commute-templates/': {
+      id: '/app/$orgSlug/account/commute-templates/'
+      path: '/account/commute-templates'
+      fullPath: '/app/$orgSlug/account/commute-templates/'
+      preLoaderRoute: typeof AppOrgSlugAccountCommuteTemplatesIndexRouteImport
       parentRoute: typeof AppOrgSlugRouteRoute
     }
     '/app/$orgSlug/account/locations/': {
@@ -945,19 +924,40 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppOrgSlugAccountLocationsIndexRouteImport
       parentRoute: typeof AppOrgSlugRouteRoute
     }
-    '/app/$orgSlug/account/commute-templates/': {
-      id: '/app/$orgSlug/account/commute-templates/'
-      path: '/account/commute-templates'
-      fullPath: '/app/$orgSlug/account/commute-templates/'
-      preLoaderRoute: typeof AppOrgSlugAccountCommuteTemplatesIndexRouteImport
+    '/app/$orgSlug/commutes/new/': {
+      id: '/app/$orgSlug/commutes/new/'
+      path: '/commutes/new'
+      fullPath: '/app/$orgSlug/commutes/new/'
+      preLoaderRoute: typeof AppOrgSlugCommutesNewIndexRouteImport
       parentRoute: typeof AppOrgSlugRouteRoute
     }
-    '/manager/$orgSlug/users/$id/update/': {
-      id: '/manager/$orgSlug/users/$id/update/'
-      path: '/users/$id/update'
-      fullPath: '/manager/$orgSlug/users/$id/update/'
-      preLoaderRoute: typeof ManagerOrgSlugUsersIdUpdateIndexRouteImport
+    '/manager/$orgSlug/users/$id/': {
+      id: '/manager/$orgSlug/users/$id/'
+      path: '/users/$id'
+      fullPath: '/manager/$orgSlug/users/$id/'
+      preLoaderRoute: typeof ManagerOrgSlugUsersIdIndexRouteImport
       parentRoute: typeof ManagerOrgSlugRouteRoute
+    }
+    '/manager/$orgSlug/users/new/': {
+      id: '/manager/$orgSlug/users/new/'
+      path: '/users/new'
+      fullPath: '/manager/$orgSlug/users/new/'
+      preLoaderRoute: typeof ManagerOrgSlugUsersNewIndexRouteImport
+      parentRoute: typeof ManagerOrgSlugRouteRoute
+    }
+    '/manager/users/$id/update/': {
+      id: '/manager/users/$id/update/'
+      path: '/$id/update'
+      fullPath: '/manager/users/$id/update/'
+      preLoaderRoute: typeof ManagerUsersIdUpdateIndexRouteImport
+      parentRoute: typeof ManagerUsersRouteRoute
+    }
+    '/app/$orgSlug/account/commute-templates/new/': {
+      id: '/app/$orgSlug/account/commute-templates/new/'
+      path: '/account/commute-templates/new'
+      fullPath: '/app/$orgSlug/account/commute-templates/new/'
+      preLoaderRoute: typeof AppOrgSlugAccountCommuteTemplatesNewIndexRouteImport
+      parentRoute: typeof AppOrgSlugRouteRoute
     }
     '/app/$orgSlug/commutes/$id/update/': {
       id: '/app/$orgSlug/commutes/$id/update/'
@@ -966,12 +966,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppOrgSlugCommutesIdUpdateIndexRouteImport
       parentRoute: typeof AppOrgSlugRouteRoute
     }
-    '/app/$orgSlug/account/commute-templates/new/': {
-      id: '/app/$orgSlug/account/commute-templates/new/'
-      path: '/account/commute-templates/new'
-      fullPath: '/app/$orgSlug/account/commute-templates/new/'
-      preLoaderRoute: typeof AppOrgSlugAccountCommuteTemplatesNewIndexRouteImport
-      parentRoute: typeof AppOrgSlugRouteRoute
+    '/manager/$orgSlug/users/$id/update/': {
+      id: '/manager/$orgSlug/users/$id/update/'
+      path: '/users/$id/update'
+      fullPath: '/manager/$orgSlug/users/$id/update/'
+      preLoaderRoute: typeof ManagerOrgSlugUsersIdUpdateIndexRouteImport
+      parentRoute: typeof ManagerOrgSlugRouteRoute
     }
     '/app/$orgSlug/account/commute-templates/$id/update/': {
       id: '/app/$orgSlug/account/commute-templates/$id/update/'
