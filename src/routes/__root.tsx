@@ -10,6 +10,7 @@ import {
 } from '@tanstack/react-router';
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools';
 import { createServerFn } from '@tanstack/react-start';
+import { NuqsAdapter } from 'nuqs/adapters/tanstack-router';
 import { type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -103,7 +104,9 @@ function RootComponent() {
   return (
     <RootDocument>
       <Providers>
-        <Outlet />
+        <NuqsAdapter>
+          <Outlet />
+        </NuqsAdapter>
         <TanStackDevtools
           config={{
             openHotkey: ['Shift', '.'], // Disable keyboard shortcut
