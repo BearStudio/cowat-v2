@@ -2,7 +2,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { keepPreviousData, useMutation, useQuery } from '@tanstack/react-query';
 import { PlusIcon } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { useForm } from 'react-hook-form';
+import { useForm, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
 import { z } from 'zod';
@@ -33,7 +33,7 @@ export const FormInvite = () => {
     defaultValues: { emails: [], role: 'member' },
   });
 
-  const emails = form.watch('emails');
+  const emails = useWatch({ control: form.control, name: 'emails' });
 
   const userSearch = useQuery({
     ...orpc.organization.searchUsersToInvite.queryOptions({

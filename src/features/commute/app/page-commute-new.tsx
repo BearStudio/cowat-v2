@@ -95,7 +95,9 @@ export const PageCommuteNew = ({
 
   const currentDate = useWatch({ control: form.control, name: 'date' });
   const onDateChangeRef = useRef(onDateChange);
-  onDateChangeRef.current = onDateChange;
+  useEffect(() => {
+    onDateChangeRef.current = onDateChange;
+  }, [onDateChange]);
   const isMounted = useRef(false);
   useEffect(() => {
     if (!isMounted.current) {

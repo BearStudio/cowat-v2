@@ -239,7 +239,7 @@ export const PageDashboard = () => {
         <BookingDrawer
           stopId={bookingInfo?.stopId ?? ''}
           commuteType={bookingInfo?.commuteType ?? 'ROUND'}
-          commuteDate={bookingInfo?.commuteDate ?? new Date()}
+          commuteDate={bookingInfo?.commuteDate ?? today.toDate()}
           stop={bookingInfo?.stop ?? null}
           driver={bookingInfo?.driver ?? null}
           isFirstStop={bookingInfo?.isFirstStop ?? false}

@@ -9,6 +9,8 @@ export default {
   title: 'Feature/Booking/BookingDrawer',
 } satisfies Meta;
 
+const today = new Date();
+
 export const RoundMiddleStop = () => {
   const [open, setOpen] = useState(false);
 
@@ -18,7 +20,7 @@ export const RoundMiddleStop = () => {
       <BookingDrawer
         stopId="stop-1"
         commuteType="ROUND"
-        commuteDate={new Date()}
+        commuteDate={today}
         stop={null}
         driver={null}
         isFirstStop={false}
@@ -39,7 +41,7 @@ export const RoundFirstStop = () => {
       <BookingDrawer
         stopId="stop-1"
         commuteType="ROUND"
-        commuteDate={new Date()}
+        commuteDate={today}
         stop={null}
         driver={null}
         isFirstStop={true}
@@ -60,7 +62,7 @@ export const RoundLastStop = () => {
       <BookingDrawer
         stopId="stop-1"
         commuteType="ROUND"
-        commuteDate={new Date()}
+        commuteDate={today}
         stop={null}
         driver={null}
         isFirstStop={false}
@@ -81,7 +83,7 @@ export const OneWayCommute = () => {
       <BookingDrawer
         stopId="stop-1"
         commuteType="ONEWAY"
-        commuteDate={new Date()}
+        commuteDate={today}
         stop={null}
         driver={null}
         isFirstStop={false}

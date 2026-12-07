@@ -16,6 +16,8 @@ export function FcmDebug() {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
+    // Browser-only API: reading it during render would break hydration.
+    // oxlint-disable-next-line react/set-state-in-effect
     if ('Notification' in window) setPermission(Notification.permission);
   }, []);
 
